@@ -45,7 +45,7 @@ Based on this pipeline, we construct **AudioDER**, a reasoning-oriented post-tra
 - an audio caption,
 - and a CoT rationale.
 
-![Image](assets/framework.jpg)
+![Overview of the AudioDER construction pipeline](assets/framework.jpg)
 
 ---
 
@@ -308,13 +308,13 @@ AudioDER/
 ## Experiment Details
 We will provide the hyperparameters and experimental settings used in our study in this repository.
 
-![Image](./assets/pyrameter.png)
+![Hyperparameters for SFT](./assets/pyrameter.png)
 
 
 ## Additional Experiments
 More supplementary experiments will be added here.
 
-![Image](./assets/results.png)
+![Extra experiments](./assets/results.png)
 
 ### Related Resources
 - Qwen2-Audio-7B-Instruct
